@@ -18,7 +18,7 @@ You talk to five agents. Each keeps one conversation with you that never starts 
 
 They're listed in the sidebar under **Agents**. A coral dot means an unread message. A row says **Working**, **Needs your approval** or **Waiting for your answer** while the agent is busy or needs you. To pin an agent to the top, press **⋯** on its row and choose **Pin to the top**.
 
-On a phone, swipe right to open the sidebar, or pull down from the top of a conversation to switch agents.
+On a phone, swipe right to open the sidebar, or pull down from the top of a conversation to search.
 
 ## Ask
 
@@ -26,7 +26,7 @@ Open an agent and type. Messages from [Today](today.md), and buttons like **Draf
 
 While it works, each step shows above the answer, like "Read Tuesday's call with Acme". When it's done they fold into one line; press it to see them again.
 
-Pick **Fast** for everyday questions or **Smart** (Pro) for harder ones, next to the send button.
+Pick **Fast** for everyday questions or **Smart** (Max) for harder ones, next to the send button.
 
 ## Send while it's answering
 
@@ -45,6 +45,8 @@ Press the magnifier (Cmd+F) to search the conversation, or the calendar to jump 
 ## The + button
 
 Attach files, see which apps are connected, add one of your [SOPs](playbook.md#sops), or start an [automation](automations.md).
+
+On a phone, **Take a photo** opens the camera. Snap a business card, a page or a whiteboard, then tap **Save as a contact**, **Copy the text** or **Remember it**, and Vendi reads the photo and does it.
 
 ## Cards
 

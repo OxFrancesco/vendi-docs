@@ -17,31 +17,38 @@ Your notetaker is how Vendi learns what happened in each call. Free includes one
 - Fathom (coming soon)
 - Read AI (coming soon)
 
-## Scheduling (Pro)
+## Scheduling (paid plans)
 
 - Google Calendar
 - Calendly
 
-With Google Calendar, Vendi works on the calendars you own and finds times that work for everyone, in their own time zone. It books, moves or cancels meetings with a Google Meet link, and each change waits for your approval. For calendars others shared with you, it only sees when they're busy. Check your own time zone with `/timezone`.
+With Google Calendar, Vendi works on the calendars you own and finds times that work for everyone, in their own time zone. It books, moves or cancels meetings with a Google Meet link, and each change waits for your approval. For calendars others shared with you, it only sees when they're busy. Check your own time zone with `/timezone`. On Google's page, leave every box ticked. If one is unticked, Vendi tells you and you connect again.
 
 With Calendly, Vendi books people into your open times. On Calendly's free plan it makes a one-time booking link instead.
 
-## CRM and workspace (Pro)
+## Events (paid plans)
+
+- Luma
+
+Press **Connect** and sign in on Luma's own page; any Luma account works. Vendi reads your applicants' answers and suggests who to admit, waitlist or decline. Each decision waits on a card, on Autopilot too, because Luma emails the guest; **Approve all** takes them together. Blasts and invites stay yours to send from Luma.
+
+## CRM and workspace (paid plans)
 
 - Notion
 - Linear
 - TTCRM
-- HubSpot (coming soon)
+- HubSpot
+- Folk
 - Salesforce (coming soon)
 - Airtable (coming soon)
 
-The [CRM](ttcrm.md) is built in. HubSpot and Salesforce need a one-time setup by a team admin.
+The [CRM](ttcrm.md) is built in. Salesforce needs a one-time setup by a team admin. In Folk, finding emails or phones uses your Folk credits, so Vendi asks first, and campaigns stay drafts for you to send.
 
-## Leads (Pro)
+## Leads (Pro and Max)
 
 - Apollo
 - Clay
-- Amplemarket (coming soon)
+- Amplemarket
 
 Finding emails uses your credits in that app, so Vendi asks first.
 
@@ -49,9 +56,9 @@ Finding emails uses your credits in that app, so Vendi asks first.
 
 - Telegram groups
 
-See [Group chats](group-chats.md).
+Coming soon. See [Group chats](group-chats.md).
 
-## Any other app (Pro)
+## Any other app (Pro and Max)
 
 Not on the list? There are three ways in, easiest first:
 

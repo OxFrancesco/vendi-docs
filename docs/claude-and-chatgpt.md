@@ -4,7 +4,7 @@ Use Vendi inside Claude or ChatGPT, or answer with your ChatGPT plan.
 
 On the site: https://ttfunnel.ai/docs/claude-and-chatgpt
 
-## Use Vendi in Claude or ChatGPT (Pro)
+## Use Vendi in Claude or ChatGPT (paid plans)
 
 Ask about your meetings, CRM and other apps from inside Claude or ChatGPT. Open **Integrations › Use Vendi in Claude or ChatGPT** and press **Set up Claude** or **Set up ChatGPT**. The guide ticks off each step as you go.
 
@@ -15,4 +15,4 @@ Changes asked from Claude or ChatGPT wait for you in [CRM Updates](approvals.md)
 
 ## Answer with your ChatGPT plan
 
-If you pay for ChatGPT, Vendi can use it for Smart answers. Press **Connect ChatGPT**, approve the short code at OpenAI and keep the page open until it connects. When ChatGPT is busy, Vendi switches back to its own model.
+If you pay for ChatGPT, Vendi can use it for Smart answers. Press **Connect ChatGPT**, approve the short code at OpenAI and keep the page open until it connects. When ChatGPT is busy, Vendi switches back to its own model. Those questions, with what Vendi reads from your apps to answer them, go to OpenAI under your ChatGPT account and the data controls you set there.

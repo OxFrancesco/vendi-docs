@@ -1,10 +1,12 @@
 # Group chats
 
-Vendi follows your Telegram groups with customers.
+Coming soon: Vendi follows your Telegram groups with customers.
 
 On the site: https://ttfunnel.ai/docs/group-chats
 
 Vendi follows the Telegram groups you share with customers and partners, so requests and promises don't get lost.
+
+Note: Coming soon. Until then, add Vendi to a group and ask it there: see [Chat apps](chat-apps.md#in-a-group).
 
 ## Set it up
 
@@ -19,3 +21,5 @@ Vendi follows the Telegram groups you share with customers and partners, so requ
 - **Urgent alerts**: a private Telegram message when something needs you now. Mute a group with its bell.
 
 You can also just ask: "What did Acme ask for in Telegram this week?"
+
+Tip: Connect a group to an agent you created, and choose what it can share there. See [Your own agents](custom-agents.md#telegram-groups).

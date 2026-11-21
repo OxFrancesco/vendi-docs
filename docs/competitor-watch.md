@@ -4,7 +4,7 @@ News about your competitors, only what's new.
 
 On the site: https://ttfunnel.ai/docs/competitor-watch
 
-Launches, pricing changes, funding, partnerships and changes in how they sell. (Pro)
+Launches, pricing changes, funding, partnerships and changes in how they sell. (Pro and Max)
 
 ## Start
 

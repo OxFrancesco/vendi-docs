@@ -22,10 +22,14 @@ Tip: **Get started** at the bottom of the sidebar keeps this list for you and ti
 | 1 | Ask about your next meeting: "Prep me for my next call" | [Today](today.md) |
 | 2 | Link WhatsApp or Telegram | [Chat apps](chat-apps.md) |
 | 3 | Review your last call and send the follow-up | [Never miss a follow-up](call-follow-ups.md) |
-| 4 | Start a weekly lead list (Pro) | [Fill your pipeline every week](weekly-pipeline.md) |
+| 4 | Start a weekly lead list (Pro and Max) | [Fill your pipeline every week](weekly-pipeline.md) |
 | 5 | Ask for a Monday recap of last week's calls | [Automations](automations.md) |
 | 6 | Add your pricing sheet and how you sell | [Playbook](playbook.md) |
 | 7 | Invite your team | [Set up your team](team-setup.md) |
+
+## After the first week
+
+[How to use TTFunnel](how-to-use.md) shows how a normal day goes and which use case fits how you sell.
 
 ## If you get stuck
 

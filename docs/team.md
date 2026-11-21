@@ -39,4 +39,4 @@ Notetakers aren't affected: each person's meetings are their own.
 - Team facts and SOPs in the [Playbook](playbook.md)
 - Who sees what in the [CRM](ttcrm.md#admin-settings)
 - [Group chats](group-chats.md)
-- The one-time setup for HubSpot and Salesforce
+- The one-time setup for Salesforce

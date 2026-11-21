@@ -18,4 +18,4 @@ Bring your team in so everyone's Vendi knows the same facts and follows the same
 
 ## Optional
 
-- Connect your customer [group chats](group-chats.md) and choose who reads each one.
+- Coming soon: connect your customer [group chats](group-chats.md) and choose who reads each one.

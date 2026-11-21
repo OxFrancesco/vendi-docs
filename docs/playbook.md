@@ -4,7 +4,7 @@ What Vendi knows about your company, you and how you sell.
 
 On the site: https://ttfunnel.ai/docs/playbook
 
-Four tabs. The more Vendi knows, the better its answers.
+Open the Playbook from the book beside your name, at the bottom of the sidebar. It has four tabs. The more Vendi knows, the better its answers.
 
 ## Company Info
 

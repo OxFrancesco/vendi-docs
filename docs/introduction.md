@@ -6,8 +6,10 @@ On the site: https://ttfunnel.ai/docs
 
 Vendi is the assistant inside TTFunnel. It reads your meeting notes, your CRM and the other apps your team uses, and answers with sources. When something should change, like a CRM field or a follow-up email, Vendi drafts it and waits for your approval.
 
-- **Onboarding guide.** Set up in ten minutes, then a short list for your first week. (https://ttfunnel.ai/docs/quickstart)
-- **Tutorials.** Step by step for the jobs that take more than one page. (https://ttfunnel.ai/docs/weekly-pipeline)
+- **Onboarding guide.** Set up in ten minutes. (https://ttfunnel.ai/docs/quickstart)
+- **How to use TTFunnel.** A normal day, and where to start. (https://ttfunnel.ai/docs/how-to-use)
+- **Tutorials.** Step by step. (https://ttfunnel.ai/docs/weekly-pipeline)
+- **Use cases.** Whole workflows, with prompts to try. (https://ttfunnel.ai/docs/conference)
 
 ## What you can ask
 

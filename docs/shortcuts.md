@@ -6,7 +6,27 @@ On the site: https://ttfunnel.ai/docs/shortcuts
 
 ## Search
 
-Press Cmd+K (Ctrl+K on Windows) anywhere to jump to a page, setting, app, agent, message or CRM record, or to start a new record. Type a full sentence and **Ask Vendi** sends it to Vendi.
+Press Cmd+K (Ctrl+K on Windows) anywhere to jump to a page, setting, app, agent, message or CRM record, or to start a new record. Type a full sentence and **Ask Vendi** sends it to Vendi. When one agent fits the job, **Ask** it sits right under. With task windows on, Shift+⏎ sends it to a task window and you stay where you are.
+
+- Ask Vendi: "Lunch with Giorgio tomorrow at 1pm"
+
+- Ask Vendi: "Find 20 heads of sales at fintechs in Italy, series A, hiring account executives"
+
+- Ask Vendi: "Add Acme Corp as a lead, met at Token2049"
+
+"Add … as a lead" puts it in your team's CRM. Admins choose which one in **CRM › Settings › Access**: TTFunnel's CRM saves it at once, and another app (Notion, HubSpot…) goes to the CRM Manager, who checks it isn't there yet and asks before adding it.
+
+A sentence that starts with "find" is a Lead Gen search: who, where, the stage, why now and how many show as chips, with what it may spend. ⏎ starts it.
+
+- Ask Vendi: "Every Monday at 9 send me new competitors"
+
+A sentence that repeats ("every Monday", "every weekday", "every month") or starts with "remind me" sets an automation, and shows when it first runs. Change it on **Automations** after.
+
+A sentence with a time books an event in Google Calendar. Each name is looked up in your CRM: with two Giorgios, pick one with the arrow keys. A name the CRM doesn't have goes to Vendi, which finds the address instead of guessing one. The invite waits five seconds with **Undo**, like an email's Undo Send, before Google sends it.
+
+## Light or dark
+
+The web app follows your device's light or dark setting. To pick one yourself, open the account menu at the bottom of the sidebar and choose **Appearance › Light**, **Dark** or **System**. The pick stays in that browser.
 
 ## Keyboard shortcuts
 

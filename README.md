@@ -37,6 +37,7 @@ The user guide for Vendi, TTFunnel's sales assistant. The same pages are on http
 - [Approvals and undo](docs/approvals.md): What waits for your OK, how to undo a change, and Notion backups.
 - [Vendi on your screen](docs/on-your-screen.md): Ask Vendi to change the page you have open, and undo it.
 - [Voice](docs/voice.md): Talk to Vendi instead of typing.
+- [Dictation](docs/dictation.md): Talk anywhere on your phone or computer, and the words land where you type.
 - [Search and shortcuts](docs/shortcuts.md): Find anything fast and drive Vendi from the keyboard.
 
 ## Selling
@@ -59,7 +60,7 @@ The user guide for Vendi, TTFunnel's sales assistant. The same pages are on http
 - [Group chats](docs/group-chats.md): Coming soon: Vendi follows your Telegram groups with customers.
 - [Desktop app](docs/desktop-app.md): Notes on your calls without a bot, on Mac and Linux.
 - [Browser extension](docs/browser-extension.md): Coming soon: save a page to your CRM tasks, or ask Vendi beside it.
-- [Phone apps](docs/phone-apps.md): Coming soon to iPhone and Android.
+- [Phone apps](docs/phone-apps.md): Get the Android app, talk to Vendi and share links, videos or files.
 
 ## Team
 
